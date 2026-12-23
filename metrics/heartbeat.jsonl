@@ -1,5 +1,3 @@
-{"t":"2026-12-16T12:10:26+00:00","waiting":4,"api":{"remaining":4909,"limit":5000,"used":91,"reset":"2026-12-16T12:29:51+00:00"},"state":"working"}
-{"t":"2026-12-16T12:10:45+00:00","waiting":4,"api":{"remaining":4900,"limit":5000,"used":100,"reset":"2026-12-16T12:29:51+00:00"},"state":"working"}
 {"t":"2026-12-16T12:20:51+00:00","waiting":4,"api":{"remaining":4863,"limit":5000,"used":137,"reset":"2026-12-16T12:29:51+00:00"},"state":"working"}
 {"t":"2026-12-16T12:30:58+00:00","waiting":4,"api":{"remaining":5000,"limit":5000,"used":0,"reset":"2026-12-16T13:30:58+00:00"},"state":"working"}
 {"t":"2026-12-16T12:41:04+00:00","waiting":4,"api":{"remaining":4978,"limit":5000,"used":22,"reset":"2026-12-16T13:31:00+00:00"},"state":"working"}
@@ -660,3 +658,4 @@
 {"t":"2026-12-23T11:45:16+00:00","waiting":4,"api":{"remaining":4887,"limit":5000,"used":113,"reset":"2026-12-23T11:54:39+00:00"},"state":"working"}
 {"t":"2026-12-23T11:55:24+00:00","waiting":4,"api":{"remaining":5000,"limit":5000,"used":0,"reset":"2026-12-23T12:55:24+00:00"},"state":"working"}
 {"t":"2026-12-23T12:05:32+00:00","waiting":4,"api":{"remaining":4978,"limit":5000,"used":22,"reset":"2026-12-23T12:55:27+00:00"},"state":"working"}
+{"t":"2026-12-23T12:15:40+00:00","waiting":4,"api":{"remaining":4956,"limit":5000,"used":44,"reset":"2026-12-23T12:55:27+00:00"},"state":"working"}
