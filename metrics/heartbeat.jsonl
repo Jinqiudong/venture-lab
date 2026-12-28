@@ -1,4 +1,3 @@
-{"t":"2026-12-21T22:04:10+00:00","state":"error","error":"gh: No server is currently available to service your request. Sorry about that. Please try resubmitting your request and contact us if the problem persists. (HTTP 503)"}
 {"t":"2026-12-21T22:14:22+00:00","waiting":4,"api":{"remaining":4892,"limit":5000,"used":108,"reset":"2026-12-21T22:23:44+00:00"},"state":"working"}
 {"t":"2026-12-21T22:24:29+00:00","waiting":4,"api":{"remaining":5000,"limit":5000,"used":0,"reset":"2026-12-21T23:24:29+00:00"},"state":"working"}
 {"t":"2026-12-21T22:34:36+00:00","waiting":4,"api":{"remaining":4977,"limit":5000,"used":23,"reset":"2026-12-21T23:24:31+00:00"},"state":"working"}
@@ -660,3 +659,4 @@
 {"t":"2026-12-28T21:36:09+00:00","waiting":4,"api":{"remaining":4978,"limit":5000,"used":22,"reset":"2026-12-28T22:26:04+00:00"},"state":"working"}
 {"t":"2026-12-28T21:46:17+00:00","waiting":4,"api":{"remaining":4956,"limit":5000,"used":44,"reset":"2026-12-28T22:26:04+00:00"},"state":"working"}
 {"t":"2026-12-28T21:56:23+00:00","waiting":4,"api":{"remaining":4934,"limit":5000,"used":66,"reset":"2026-12-28T22:26:04+00:00"},"state":"working"}
+{"t":"2026-12-28T22:06:31+00:00","waiting":4,"api":{"remaining":4912,"limit":5000,"used":88,"reset":"2026-12-28T22:26:04+00:00"},"state":"working"}
